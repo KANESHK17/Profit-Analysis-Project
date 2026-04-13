@@ -87,6 +87,4 @@ New York emerges as the top-performing state by profit.
 
 ROI patterns show significant variation across states.
 
-📬 Contact
 
-For any queries, feel free to raise an issue in the repository or reach out.
